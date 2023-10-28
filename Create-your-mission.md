@@ -1,0 +1,11 @@
+example 
+
+```json
+   {
+        "id": "numerai",
+        "version": 1,
+        "name": "Planète Numerai",
+        "name_fr": "Planète Numerai",
+        "name_en": "Numerai Planet"
+    }
+```
